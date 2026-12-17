@@ -617,3 +617,7 @@
  .hero .ga-role-framing.ga-system-ribbon-hero .ga-role-lead { font-size:12px; }
  .hero .ga-role-framing.ga-system-ribbon-hero .ga-role-hook { font-size:16px; text-wrap:balance; }
 }
+
+/* Venue line under the paper title */
+.hero .paper-venue { margin:18px auto 0; font-size:15px; font-weight:600; letter-spacing:.16em; color:var(--green); text-align:center; }
+@media(max-width:680px){ .hero .paper-venue { margin-top:14px; font-size:13px; } }

@@ -1,0 +1,14 @@
+/* Overview video band: sits right under the authors and paper buttons */
+.overview-video{padding:54px 0 60px;background:#f3f7e9;border-top:1px solid #e2ead1;border-bottom:1px solid #e2ead1}
+.overview-video-heading{margin:0 auto 24px;text-align:center}
+.overview-video-heading p{margin:0 0 9px;color:#4f7a00;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.overview-video-heading h2{margin:0;font-size:clamp(28px,3.6vw,43px);line-height:1.15;letter-spacing:-1.2px;color:#151619}
+.overview-video-frame{max-width:1040px;margin:0 auto;border:1px solid #d3dcc0;border-radius:14px;overflow:hidden;background:#050605;box-shadow:0 22px 50px -30px rgba(21,22,25,.55)}
+.overview-video-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#050605}
+@media (max-width:680px){
+  .overview-video{padding:36px 0 40px}
+  .overview-video-heading{margin-bottom:16px}
+  .overview-video-frame{border-radius:10px}
+  /* keep the phone nav as it was (Method, Results): "Video" is hidden there by the site's first-child rule */
+  .nav-links a[href="#overview"]{display:none}
+}

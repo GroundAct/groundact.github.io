@@ -14,11 +14,12 @@ window.addEventListener('pageshow', () => {
 </script>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="theme-neutral.css?v=20260930-copy"><link rel="stylesheet" href="physical-flow.css?v=20260930-copy"><script src="script.js?v=20260930-best" defer></script><script src="motion.js" defer></script><link rel="stylesheet" href="editorial.css?v=20261007-links"><script src="physical-flow.js?v=20260930-clean" defer></script>
 <link rel="stylesheet" href="groundact-motion.css?v=4.4.8">
+<link rel="stylesheet" href="overview-video.css?v=20261218">
 <script src="groundact-motion.js?v=4.4.6-1" defer></script>
 </head>
 <body>
 <a class="skip" href="#overview">Skip to content</a>
-<header class="nav-wrap"><nav class="nav container" aria-label="Main navigation"><a href="#top" class="brand" aria-label="GroundAct home"><img class="brand-mark" src="assets/brand-token.svg" width="44" height="32" alt="" aria-hidden="true">Ground<span>Act</span></a><div class="nav-links"><a href="#overview">Overview</a><a href="#method">Method</a><a href="#results">Results</a></div><a href="https://arxiv.org/pdf/2610.07521v1" class="nav-paper" target="_blank" rel="noopener noreferrer">Paper</a></nav></header>
+<header class="nav-wrap"><nav class="nav container" aria-label="Main navigation"><a href="#top" class="brand" aria-label="GroundAct home"><img class="brand-mark" src="assets/brand-token.svg" width="44" height="32" alt="" aria-hidden="true">Ground<span>Act</span></a><div class="nav-links"><a href="#video">Video</a><a href="#overview">Overview</a><a href="#method">Method</a><a href="#results">Results</a></div><a href="https://arxiv.org/pdf/2610.07521v1" class="nav-paper" target="_blank" rel="noopener noreferrer">Paper</a></nav></header>
 <main id="top">
 <section class="hero"><div class="container hero-content">
 <div class="hero-wordmark" aria-hidden="true"><img class="hero-brand-mark" src="assets/brand-token-dark.svg" width="112" height="72" alt=""><span class="hero-name">GroundAct<span class="wordmark-period">.</span></span></div>
@@ -29,6 +30,18 @@ window.addEventListener('pageshow', () => {
 <div class="affiliations"><span class="nvidia"><sup>1</sup>NVIDIA</span><span><sup>2</sup>UMich</span><span><sup>3</sup>UCLA</span><span><sup>4</sup>JHU</span><span><sup>5</sup>USC</span><span><sup>6</sup>Stanford</span></div>
 <p class="author-note">† Work done during an internship at NVIDIA.</p>
 <div class="resource-links"><a href="https://arxiv.org/pdf/2610.07521v1" class="button primary" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5h6l4 4v11H5zM11 2.5v4h4M8 10h4M8 13h4"/></svg>Read The Paper</a><a href="#citation" class="button secondary">BibTeX <span aria-hidden="true">↗</span></a></div></div></section>
+<section class="overview-video" id="video" aria-labelledby="video-title">
+  <div class="container">
+    <div class="overview-video-heading"><p>53-Second Overview</p><h2 id="video-title">GroundAct, in motion.</h2></div>
+    <div class="overview-video-frame">
+      <video autoplay muted loop playsinline controls preload="metadata" poster="assets/groundact-overview-poster.jpg" aria-label="Fifty-three-second visual overview of GroundAct">
+        <source src="assets/groundact-overview.mp4" type="video/mp4">
+        Your browser does not support embedded MP4 video.
+      </video>
+    </div>
+  </div>
+  <script>(function(){var v=document.querySelector('#video video');if(v&&window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}})();</script>
+</section>
 <section class="flow-section container" id="physical-flow" aria-labelledby="flow-title">
   <div class="flow-heading">
     <div><p class="flow-principles"><span><strong>Entity</strong> As Grounding Unit</span><span aria-hidden="true">·</span><span><strong>Token-as-Reference</strong> As Grounding Mechanism</span></p><h2 id="flow-title">Make Grounding Consequential For Planning.</h2></div>
